@@ -1,5 +1,149 @@
+/* Global styles */
 body {
   background-color: #f9f5f0;
-  font-family: Arial, sans-serif;
   color: #333333;
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.6;
+  margin: 0;
+  padding: 0;
+}
+
+#wrapper {
+  width: 90%;
+  max-width: 1000px;
+  margin: 0 auto;
+  background-color: #ffffff;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Header and navigation */
+header {
+  background-color: #4a2c2a;
+  color: #ffffff;
+  padding: 25px;
+  text-align: center;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2.2em;
+  letter-spacing: 2px;
+}
+
+header p {
+  margin: 5px 0 0 0;
+  font-size: 1em;
+  color: #e6d5c3;
+}
+
+nav {
+  background-color: #6f4e37;
+  text-align: center;
+  padding: 12px 0;
+}
+
+/* Bonus feature: CSS transition on nav links */
+nav a {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 10px 15px;
+  display: inline-block;
+  transition: background-color 0.3s ease;
+}
+
+nav a:hover {
+  background-color: #3e2723;
+  border-radius: 4px;
+}
+
+/* Main content */
+main {
+  padding: 30px;
+}
+
+h2 {
+  color: #4a2c2a;
+  border-bottom: 2px solid #e6d5c3;
+  padding-bottom: 8px;
+}
+
+.hero-img {
+  width: 100%;
+  max-height: 380px;
+  object-fit: cover;
+  border-radius: 6px;
+  margin-bottom: 20px;
+}
+
+/* Table layout */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 20px 0;
+}
+
+th, td {
+  border: 1px solid #d7ccc8;
+  padding: 12px;
+  text-align: left;
+}
+
+th {
+  background-color: #4a2c2a;
+  color: #ffffff;
+}
+
+tr:nth-child(even) {
+  background-color: #f9f5f0;
+}
+
+/* Contact form layout */
+form {
+  background-color: #f9f5f0;
+  padding: 20px;
+  border-radius: 6px;
+  border: 1px solid #d7ccc8;
+}
+
+label {
+  display: block;
+  font-weight: bold;
+  margin-top: 12px;
+}
+
+input[type="text"], input[type="email"], select, textarea {
+  width: 95%;
+  padding: 10px;
+  margin-top: 5px;
+  border: 1px solid #bcaaa4;
+  border-radius: 4px;
+}
+
+input[type="submit"] {
+  background-color: #4a2c2a;
+  color: #ffffff;
+  border: none;
+  padding: 12px 24px;
+  margin-top: 15px;
+  font-size: 1em;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+input[type="submit"]:hover {
+  background-color: #6f4e37;
+}
+
+/* Footer */
+footer {
+  background-color: #4a2c2a;
+  color: #e6d5c3;
+  text-align: center;
+  padding: 15px;
+  font-size: 0.9em;
+}
+
+footer a {
+  color: #ffffff;
 }
