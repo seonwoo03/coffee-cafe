@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact Coffee Cafe in Bucktown for private event catering, whole bean orders, or general feedback.">
+  <meta name="keywords" content="Contact Coffee Cafe, Chicago coffee catering, Bucktown cafe inquiry">
+  <title>Coffee Cafe | Contact</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="wrapper">
+    <header>
+      <h1>Coffee Cafe</h1>
+      <p>Locally Roasted Specialty Coffee in Bucktown, Chicago</p>
+    </header>
+
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="menu.html">Menu</a>
+      <a href="beans.html">Our Beans</a>
+      <a href="about.html">About Us</a>
+      <a href="events.html">Events</a>
+      <a href="location.html">Location &amp; Hours</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+
+    <main>
+      <h2>Contact Us &amp; Catering Requests</h2>
+      <p>Have a question about our seasonal menu, private event catering, or local artist nights? Fill out the form below or email us directly at <a href="mailto:hello@coffeecafe-bucktown.com">hello@coffeecafe-bucktown.com</a>.</p>
+
+      <!-- Required form with 3+ elements and server-side processing -->
+      <form action="https://httpbin.org/post" method="post">
+        <label for="customer_name">Full Name:</label>
+        <input type="text" id="customer_name" name="customer_name" required>
+
+        <label for="customer_email">Email Address:</label>
+        <input type="email" id="customer_email" name="customer_email" required>
+
+        <label for="inquiry_topic">Inquiry Topic:</label>
+        <select id="inquiry_topic" name="inquiry_topic">
+          <option value="general">General Question</option>
+          <option value="catering">Office &amp; Event Catering</option>
+          <option value="beans">Wholesale &amp; Bean Orders</option>
+          <option value="events">Community Event Hosting</option>
+        </select>
+
+        <label for="customer_message">Message:</label>
+        <textarea id="customer_message" name="customer_message" rows="5" required></textarea>
+
+        <input type="submit" value="Send Message">
+      </form>
+    </main>
+
+    <footer>
+      <p>&copy; 2026 Coffee Cafe | 1842 N Damen Ave, Chicago, IL 60647</p>
+      <p>Email us: <a href="mailto:hello@coffeecafe-bucktown.com">hello@coffeecafe-bucktown.com</a></p>
+    </footer>
+  </div>
+</body>
+</html>
