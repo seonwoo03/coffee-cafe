@@ -147,3 +147,23 @@ footer {
 footer a {
   color: #ffffff;
 }
+
+/* Bonus feature: CSS Image Gallery */
+.gallery {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.gallery img {
+  width: 31%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 6px;
+  transition: transform 0.3s ease;
+}
+
+.gallery img:hover {
+  transform: scale(1.05);
+}
